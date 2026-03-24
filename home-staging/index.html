@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StageAI | Home Staging Platform</title>
+    <meta name="description" content="A dynamic visualization tool that revolutionizes the home decor process by leveraging computer vision and spatial analysis.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-glow"></div>
+    
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="../index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                <span>Stage<strong class="gradient-text">AI</strong></span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#demo">How it Works</a>
+                <a href="../index.html" class="btn btn-outline" style="margin-left: 12px;">Back to Portfolio</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-text" data-aos="fade-up">
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    Next Gen Interior Design
+                </div>
+                <h1 class="title">Revolutionize Your <br><span class="gradient-text">Home Decor</span> Process</h1>
+                <p class="subtitle">Leverage computer vision and spatial analysis to instantly visualize optimal furniture placement with real-time, interactive 3D mockups.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary cta-glow">Start Staging Free</button>
+                    <a href="#demo" class="btn btn-ghost">Watch Demo
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                    </a>
+                </div>
+                <div class="stats-row">
+                    <div class="stat"><span class="stat-val">10x</span><span class="stat-label">Faster Design</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-val">98%</span><span class="stat-label">Accuracy</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-val">3D</span><span class="stat-label">Real-time</span></div>
+                </div>
+            </div>
+            
+            <div class="hero-visual" data-aos="fade-left">
+                <!-- Parallax container -->
+                <div class="parallax-scene" id="scene">
+                    <div class="ui-mockup mockup-back" data-depth="0.2">
+                        <div class="mockup-header">
+                            <div class="window-controls">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="window-title">Original Room Scan</div>
+                        </div>
+                        <div class="img-placeholder bg-room">
+                            <div class="wireframe-grid"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="ui-mockup mockup-front" data-depth="0.6">
+                        <div class="mockup-header">
+                            <div class="window-controls">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="window-title">AI Staged Result <span class="badge-small">Optimized</span></div>
+                        </div>
+                        <div class="img-placeholder bg-staged">
+                            <div class="scan-line"></div>
+                            
+                            <!-- Furniture place markers -->
+                            <div class="focus-point pt-1">
+                                <div class="point-ripple"></div>
+                                <div class="tooltip">Sofa Setup</div>
+                            </div>
+                            <div class="focus-point pt-2">
+                                <div class="point-ripple"></div>
+                                <div class="tooltip">Coffee Table</div>
+                            </div>
+                            <div class="focus-point pt-3">
+                                <div class="point-ripple"></div>
+                                <div class="tooltip">Accent Chair</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-element el-1" data-depth="0.8">
+                        <div class="glass-pill">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            Space Analyzed
+                        </div>
+                    </div>
+                    <div class="floating-element el-2" data-depth="1.2">
+                        <div class="glass-pill">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                            Furniture Placed
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-heading">CAPABILITIES</span>
+                <h2>Powered by <span class="gradient-text">Advanced AI</span></h2>
+                <p>Our platform uses state-of-the-art algorithms to understand your space and furnish it instantaneously.</p>
+            </div>
+            
+            <div class="feature-grid">
+                <div class="feature-card" data-aos="fade-up" data-delay="100">
+                    <div class="icon-box icon-rose">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="7.5 4.21 12 6.81 16.5 4.21"></polyline><polyline points="7.5 19.79 7.5 14.6 3 12"></polyline><polyline points="21 12 16.5 14.6 16.5 19.79"></polyline><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <h3>Computer Vision</h3>
+                    <p>Instantly map out room dimensions, detect existing structures like windows and doors, and calculate lighting profiles from a single 2D image.</p>
+                    <a href="#" class="feature-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-delay="200">
+                    <div class="icon-box icon-purple">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </div>
+                    <h3>Spatial Analysis</h3>
+                    <p>Our AI determines the optimal flow and furniture arrangement, taking into account focal points, walkways, and ergonomic design principles.</p>
+                    <a href="#" class="feature-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-delay="300">
+                    <div class="icon-box icon-pink">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"></path></svg>
+                    </div>
+                    <h3>Interactive 3D Mockups</h3>
+                    <p>Walk through your newly designed room in real-time. Swap out furniture pieces, change layouts, and customize material finishes instantly.</p>
+                    <a href="#" class="feature-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box" data-aos="zoom-in">
+                <div class="cta-glow-bg"></div>
+                <h2>Ready to transform your space?</h2>
+                <p>Join thousands of interior designers and homeowners who have streamlined their workflow and unlocked their home's potential.</p>
+                <div class="cta-actions">
+                    <button class="btn btn-primary">Start Staging Free</button>
+                    <button class="btn btn-outline" style="border-color: rgba(255,255,255,0.2);">Request Demo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="brand">
+                    <div class="logo">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                        <span>Stage<strong>AI</strong></span>
+                    </div>
+                    <p>Designed as part of Praneet's Portfolio.</p>
+                </div>
+                <div class="links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="../index.html">Back to Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

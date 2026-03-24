@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praneet | Portfolio</title>
+    <meta name="description" content="Portfolio of Praneet — Student at Lovely Professional University, showcasing projects, education, and skills.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated background particles -->
+    <div class="bg-particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">P<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text">Praneet</span>
+            </h1>
+            <p class="hero-subtitle">
+                A passionate student & aspiring developer building meaningful digital experiences.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View Projects</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="1">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="2027">0</span>
+                    <span class="stat-label">Expected Grad</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Dedication</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 / About</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-description">
+                        I'm a dedicated student currently pursuing my degree at <strong>Lovely Professional University</strong>. 
+                        With a strong foundation from <strong>Delhi Public School</strong>, I have developed a keen interest 
+                        in technology.
+                    </p>
+                    <p class="about-description">
+                        I'm passionate about creating impactful digital solutions and constantly exploring 
+                        new technologies to expand my skill set. My goal is to leverage technology to solve 
+                        real-world problems and make a positive impact.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                            </div>
+                            <div>
+                                <h4>Student</h4>
+                                <p>Lovely Professional University</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div>
+                                <h4>Developer</h4>
+                                <p>Web Development Enthusiast</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            </div>
+                            <div>
+                                <h4>Learner</h4>
+                                <p>Always Growing</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-skills">
+                    <h3 class="skills-title">Technologies & Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-tag">HTML</div>
+                        <div class="skill-tag">CSS</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">Web Design</div>
+                        <div class="skill-tag">UI/UX</div>
+                        <div class="skill-tag">Problem Solving</div>
+                        <div class="skill-tag">Team Work</div>
+                        <div class="skill-tag">Communication</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 / Education</span>
+                <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge">University</div>
+                        <h3 class="timeline-title">Lovely Professional University</h3>
+                        <p class="timeline-subtitle">Punjab, India</p>
+                        <p class="timeline-description">
+                            Currently pursuing my undergraduate degree with a focus on technology 
+                            and building practical skills through hands-on projects and coursework.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Undergraduate</span>
+                            <span>Computer Science</span>
+                            <span>Current</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge school">School</div>
+                        <h3 class="timeline-title">Delhi Public School</h3>
+                        <p class="timeline-subtitle">India</p>
+                        <p class="timeline-description">
+                            Completed my schooling with a strong academic foundation. 
+                            Developed critical thinking skills and a passion for learning 
+                            that continues to drive my academic journey.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Schooling</span>
+                            <span>Strong Foundation</span>
+                            <span>Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 / Certifications</span>
+                <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+                <p class="section-subtitle">Professional courses and certifications I have completed</p>
+            </div>
+            <div class="certifications-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px;">
+                <div class="timeline-card" data-aos="fade-up">
+                    <div class="timeline-badge">Infosys</div>
+                    <h3 class="timeline-title" style="font-size: 1.1rem; line-height: 1.5; margin-bottom: 0.5rem;">Build Generative AI Apps and Solutions with No-Code Tools</h3>
+                    <a href="https://infyspringboard.onwingspan.com/web/en/app/toc/lex_auth_014157683688415232146/overview" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; color: #6366f1; text-decoration: none; font-weight: 500;">
+                        View Course <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                </div>
+                <div class="timeline-card" data-aos="fade-up">
+                    <div class="timeline-badge" style="background: rgba(168, 85, 247, 0.15); color: #c084fc;">Udemy</div>
+                    <h3 class="timeline-title" style="font-size: 1.1rem; line-height: 1.5; margin-bottom: 0;">Master Generative AI and Generative AI Tools</h3>
+                </div>
+                <div class="timeline-card" data-aos="fade-up">
+                    <div class="timeline-badge" style="background: rgba(14, 165, 233, 0.15); color: #38bdf8;">LinkedIn Learning</div>
+                    <h3 class="timeline-title" style="font-size: 1.1rem; line-height: 1.5; margin-bottom: 0.5rem;">Artificial Intelligence And Generative AI</h3>
+                    <a href="https://www.linkedin.com/learning/certificates/9f0115dd48577a9b9f354226b3acea41415c09143e4c173f85223a6c807b1373?trk=share_certificate" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; color: #38bdf8; text-decoration: none; font-weight: 500;">
+                        View Certificate <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                </div>
+                <div class="timeline-card" data-aos="fade-up">
+                    <div class="timeline-badge" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24;">Simplilearn</div>
+                    <h3 class="timeline-title" style="font-size: 1.1rem; line-height: 1.5; margin-bottom: 0.5rem;">Certified Associate in Project Management</h3>
+                    <a href="https://simpli-web.app.link/e/6yrtsYHCG1b" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; color: #fbbf24; text-decoration: none; font-weight: 500;">
+                        View Certificate <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                </div>
+                <div class="timeline-card" data-aos="fade-up">
+                    <div class="timeline-badge" style="background: rgba(239, 68, 68, 0.15); color: #f87171;">Google</div>
+                    <h3 class="timeline-title" style="font-size: 1.1rem; line-height: 1.5; margin-bottom: 0.5rem;">The Bits and Bytes of Computer Networking</h3>
+                    <a href="https://www.coursera.org/account/accomplishments/verify/34S2EQ1BX7ZM" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; color: #f87171; text-decoration: none; font-weight: 500;">
+                        View Certificate <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04 / Projects</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Here are some of the projects I've worked on</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card featured" data-aos="fade-up">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <div class="wave-bg">
+                                <svg viewBox="0 0 500 200" preserveAspectRatio="none">
+                                    <path d="M0,100 C150,200 350,0 500,100 L500,200 L0,200 Z" fill="url(#wave-gradient)" opacity="0.3"/>
+                                    <path d="M0,120 C150,180 350,40 500,120 L500,200 L0,200 Z" fill="url(#wave-gradient)" opacity="0.5"/>
+                                    <path d="M0,140 C150,160 350,80 500,140 L500,200 L0,200 Z" fill="url(#wave-gradient)" opacity="0.7"/>
+                                    <defs>
+                                        <linearGradient id="wave-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#6366f1"/>
+                                            <stop offset="50%" style="stop-color:#8b5cf6"/>
+                                            <stop offset="100%" style="stop-color:#a78bfa"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="project-visual-content">
+                                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="1.5">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <span class="project-visual-text">River Jobs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-type">Web Development</span>
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <h3 class="project-title">River Jobs Website</h3>
+                        <p class="project-description">
+                            Designed and developed a comprehensive River Jobs website — a job portal 
+                            focused on connecting job seekers with relevant opportunities. The platform 
+                            features an intuitive user interface, job listings, search functionality, 
+                            and a modern, responsive design.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Web Design</span>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="https://cse326-project-k23bm-rollnos-7-16-18.netlify.app/homepage" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem; border-radius: 8px; display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;">
+                                <span>Visit Website</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add second project: Home Decor -->
+                <div class="project-card" data-aos="fade-up" style="margin-top: 32px;">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <div class="wave-bg">
+                                <svg viewBox="0 0 500 200" preserveAspectRatio="none">
+                                    <path d="M0,100 C150,200 350,0 500,100 L500,200 L0,200 Z" fill="url(#wave-gradient-2)" opacity="0.3"/>
+                                    <path d="M0,120 C150,180 350,40 500,120 L500,200 L0,200 Z" fill="url(#wave-gradient-2)" opacity="0.5"/>
+                                    <path d="M0,140 C150,160 350,80 500,140 L500,200 L0,200 Z" fill="url(#wave-gradient-2)" opacity="0.7"/>
+                                    <defs>
+                                        <linearGradient id="wave-gradient-2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#f43f5e"/>
+                                            <stop offset="50%" style="stop-color:#e11d48"/>
+                                            <stop offset="100%" style="stop-color:#be123c"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="project-visual-content">
+                                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="1.5">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                    <polyline points="7.5 4.21 12 6.81 16.5 4.21"></polyline>
+                                    <polyline points="7.5 19.79 7.5 14.6 3 12"></polyline>
+                                    <polyline points="21 12 16.5 14.6 16.5 19.79"></polyline>
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                </svg>
+                                <span class="project-visual-text">Home Decor</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-type">Web Development & AI</span>
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <h3 class="project-title">Home Staging Platform</h3>
+                        <p class="project-description">
+                            Developed a dynamic visualization tool that revolutionizes the home decor process by leveraging computer vision and spatial analysis. The platform allows users to input images of their rooms and receive optimal furniture placement. Provides real-time, interactive 3D mockups, improving the interior design planning process.
+                        </p>
+                        <div class="project-tech">
+                            <span>Computer Vision</span>
+                            <span>3D Mockups</span>
+                            <span>Spatial Analysis</span>
+                            <span>Web Platform</span>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="./home-staging/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem; border-radius: 8px; display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;">
+                                <span>Visit Website</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05 / Contact</span>
+                <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Have a question or want to work together? Feel free to reach out!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card" id="contact-email">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
+                    </div>
+                    <h3>Email</h3>
+                    <p>Drop me a message</p>
+                </div>
+                <div class="contact-card" id="contact-linkedin">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <p>Let's connect</p>
+                </div>
+                <div class="contact-card" id="contact-github">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>Check out my code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content" style="display: flex; flex-direction: column; align-items: center; gap: 20px;">
+                <div class="footer-profile" style="width: 80px; height: 80px; border-radius: 50%; overflow: hidden; border: 2px solid var(--accent-mid);">
+                    <img src="profile.jpg" alt="Praneet Pal Singh" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p class="footer-text">
+                    &copy; 2026 Praneet. Built with passion & code.
+                </p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#education">Education</a>
+                    <a href="#certifications">Certifications</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
